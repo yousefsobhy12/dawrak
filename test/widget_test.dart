@@ -1,30 +1,21 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter_test/flutter_test.dart';
+import 'package:dawrak/core/theme/app_colors.dart';
+import 'package:dawrak/core/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
-
-import 'package:dawrak/main.dart';
+import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('light theme uses the warm cream and deep green tokens', () {
+    final theme = AppTheme.light(const Locale('ar'));
+    expect(theme.scaffoldBackgroundColor, AppColors.lightBackground);
+    expect(theme.colorScheme.primary, AppColors.lightPrimary);
+    expect(theme.textTheme.headlineMedium?.fontFamily, 'NotoKufiArabic');
+    expect(theme.textTheme.bodyMedium?.fontFamily, 'IBMPlexSansArabic');
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
-
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('dark theme uses soft neutral tokens and sage accents', () {
+    final theme = AppTheme.dark(const Locale('en'));
+    expect(theme.scaffoldBackgroundColor, AppColors.darkBackground);
+    expect(theme.colorScheme.primary, AppColors.darkPrimary);
+    expect(theme.textTheme.bodyMedium?.fontFamily, 'BricolageGrotesque');
   });
 }
