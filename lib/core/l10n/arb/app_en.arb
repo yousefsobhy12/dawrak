@@ -1,0 +1,116 @@
+{
+  "appName": "Dawrak",
+  "tagline": "Book your clinic appointment with ease",
+  "welcomeBack": "Welcome back",
+  "signInSubtitle": "Sign in to manage your appointments",
+  "email": "Email",
+  "emailHint": "name@example.com",
+  "password": "Password",
+  "passwordHint": "Enter your password",
+  "signIn": "Sign in",
+  "forgotPassword": "Forgot your password?",
+  "noAccount": "New to Dawrak?",
+  "createAccount": "Create account",
+  "signUpTitle": "Create your account",
+  "signUpSubtitle": "Book appointments and follow them in one place",
+  "fullName": "Full name",
+  "fullNameHint": "Enter your full name",
+  "confirmPassword": "Confirm password",
+  "alreadyAccount": "Already have an account?",
+  "verifyTitle": "Verify your email",
+  "verifySubtitle": "We sent a 6-digit code to {email}",
+  "@verifySubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verificationCode": "Verification code",
+  "verify": "Verify",
+  "resendCode": "Resend code",
+  "resendIn": "Resend in {seconds}s",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "codeSent": "A new code was sent to your email",
+  "forgotTitle": "Reset your password",
+  "forgotSubtitle": "Enter your email and we will send you a 6-digit code",
+  "sendCode": "Send code",
+  "resetTitle": "Set a new password",
+  "resetSubtitle": "Enter the code sent to {email} and choose a new password",
+  "@resetSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "newPassword": "New password",
+  "resetPassword": "Save new password",
+  "passwordUpdated": "Your password was updated. Sign in with it now.",
+  "backToSignIn": "Back to sign in",
+  "continueAsGuest": "Browse as guest",
+  "guestBanner": "You are browsing as a guest. Sign in to book an appointment.",
+  "serviceNotConfigured": "The service is not configured yet. You can still browse the app as a guest.",
+  "signOut": "Sign out",
+  "exitGuest": "Exit guest mode",
+  "home": "Home",
+  "myBookings": "My bookings",
+  "account": "Account",
+  "greeting": "Hello, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "guestName": "Guest",
+  "homePlaceholderTitle": "Doctors and specialties are coming next",
+  "homePlaceholderBody": "This is the Dawrak home shell. Browsing specialties and doctors arrives in the next session.",
+  "bookingsPlaceholderTitle": "No bookings yet",
+  "bookingsPlaceholderBody": "Your upcoming and past appointments will appear here.",
+  "language": "Language",
+  "arabic": "العربية",
+  "english": "English",
+  "theme": "Appearance",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "signedInAs": "Signed in as {email}",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "guestMode": "Guest mode",
+  "nameRequired": "Please enter your name",
+  "emailRequired": "Please enter your email",
+  "emailInvalid": "Please enter a valid email address",
+  "passwordRequired": "Please enter your password",
+  "passwordTooShort": "Password must be at least 6 characters",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "codeRequired": "Please enter the verification code",
+  "codeInvalid": "The code must be 6 digits",
+  "errorInvalidCredentials": "Incorrect email or password",
+  "errorEmailNotConfirmed": "Your email is not verified yet. Enter the code we sent you.",
+  "errorUserExists": "An account with this email already exists",
+  "errorWeakPassword": "This password is too weak. Choose a stronger one.",
+  "errorInvalidCode": "The code is incorrect. Check it and try again.",
+  "errorExpiredCode": "The code has expired. Request a new one.",
+  "errorRateLimit": "Too many attempts. Wait a little and try again.",
+  "errorNetwork": "Connection problem. Check your internet and try again.",
+  "errorNotConfigured": "The service is not configured yet",
+  "errorUnknown": "Something went wrong. Please try again.",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "total": "Total",
+  "confirmBooking": "Confirm booking",
+  "currencyEgp": "EGP"
+}
